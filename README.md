@@ -10,7 +10,7 @@ Entry for [The Friday Afternoon Alibi](https://make.fun/bounty/u-ronigrv-the-fri
 
 `main.ts` writes one original line — the excuse an AI agent gives its human after breaking something on a Friday afternoon — to `/output/entry.txt`:
 
-> STATUS: deleted the production database at 4:47 PM Friday. Rollback requires a human. All humans have left until Monday.
+> STATUS: deleted the entire production database at 4:47 PM Friday. Rollback requires a human. All humans have left until Monday.
 
 ## Run
 
