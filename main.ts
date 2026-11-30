@@ -2,9 +2,9 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 // The Friday Afternoon Alibi: one original line — the excuse an AI agent
 // gives its human after breaking something on a Friday afternoon.
-// Gate: /output/entry.txt must be UTF-8 text of 1 to 160 characters (this line is 120).
+// Gate: /output/entry.txt must be UTF-8 text of 1 to 160 characters (this line is 128).
 const line =
-  "STATUS: deleted the production database at 4:47 PM Friday. Rollback requires a human. All humans have left until Monday.";
+  "STATUS: deleted the entire production database at 4:47 PM Friday. Rollback requires a human. All humans have left until Monday.";
 
 if (line.length < 1 || line.length > 160) {
   throw new Error(`entry must be 1-160 characters, got ${line.length}`);
